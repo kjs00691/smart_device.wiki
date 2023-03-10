@@ -1,1 +1,1 @@
-# smart device
+smart device
