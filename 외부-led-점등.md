@@ -1,6 +1,3 @@
-# 외부 led 점등
-
-
 ##  코드
 ***
 <img width="402" alt="코드" src="https://user-images.githubusercontent.com/63302658/226081237-f7e84b35-78d4-455f-94c1-e528d0f3b2f0.png">
