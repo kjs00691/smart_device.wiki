@@ -15,7 +15,7 @@ tools > board > boardsmanager > esp32 install
 
 ![화면 캡처 2023-03-11 012443](https://user-images.githubusercontent.com/63302658/224369305-b59d3e38-d7c7-4f22-a6a0-bba20041dff8.png)
 
-## 3. 아두이노에 위 코드를 입력한다.
+## 3. 아두이노에 아래 코드를 입력한다.
 ###  코드
 <img width="476" alt="KakaoTalk_20230310_192851128" src="https://user-images.githubusercontent.com/63302658/224357881-03ce2db4-8c2d-4ffb-b9a0-e93731cef36f.png">
 
