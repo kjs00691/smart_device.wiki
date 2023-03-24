@@ -19,6 +19,11 @@ tools > board > boardsmanager > esp32 install
 <img width="476" alt="KakaoTalk_20230310_192851128" src="https://user-images.githubusercontent.com/63302658/224357881-03ce2db4-8c2d-4ffb-b9a0-e93731cef36f.png">
 
 
+## 실습
+1. 아두이노를 설치를 한다.
+2. 아두이노 설정을 한다.
+3. 아두이노에 위 코드를 입력한다.
+4. esp32보드를 연결하고 실행한다.
 
 ## 결과
 
