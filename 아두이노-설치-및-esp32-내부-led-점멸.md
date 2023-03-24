@@ -2,6 +2,8 @@
 ![화면 캡처 2023-03-11 003612](https://user-images.githubusercontent.com/63302658/224358212-ee266f26-92be-40da-aaac-bfe210aeaa8b.png)
 https://www.arduino.cc/
 
+
+
 ## 설정
 file > preferences > 링크 넣기
 
@@ -11,8 +13,12 @@ tools > board > boardsmanager > esp32 install
 
 ![화면 캡처 2023-03-11 012443](https://user-images.githubusercontent.com/63302658/224369305-b59d3e38-d7c7-4f22-a6a0-bba20041dff8.png)
 
+
+
 ## 코드
 <img width="476" alt="KakaoTalk_20230310_192851128" src="https://user-images.githubusercontent.com/63302658/224357881-03ce2db4-8c2d-4ffb-b9a0-e93731cef36f.png">
+
+
 
 ## 결과
 
@@ -20,6 +26,9 @@ tools > board > boardsmanager > esp32 install
 
 
 https://user-images.githubusercontent.com/63302658/224357627-9c58b12d-cb8a-4a38-8626-bea3863682d7.mp4
+
+
+
 
 
 
