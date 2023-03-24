@@ -1,11 +1,11 @@
 # 실습
 
-## 1. 아두이노 설치
+## 아두이노 설치
 ###  아두이노를 설치를 한다.
 ![화면 캡처 2023-03-11 003612](https://user-images.githubusercontent.com/63302658/224358212-ee266f26-92be-40da-aaac-bfe210aeaa8b.png)
 https://www.arduino.cc/
 
-## 2. 설정
+## 설정
 ###  아두이노 설정을 한다.
 file > preferences > 링크 넣기
 
@@ -15,13 +15,13 @@ tools > board > boardsmanager > esp32 install
 
 ![화면 캡처 2023-03-11 012443](https://user-images.githubusercontent.com/63302658/224369305-b59d3e38-d7c7-4f22-a6a0-bba20041dff8.png)
 
-## 3. 코드
+## 코드
 ###  아두이노에 아래 코드를 입력한다.
 <img width="476" alt="KakaoTalk_20230310_192851128" src="https://user-images.githubusercontent.com/63302658/224357881-03ce2db4-8c2d-4ffb-b9a0-e93731cef36f.png">
 
-## 4. 결과
+## 결과
 
-###  esp32보드를 연결하고 실행한다.
+### esp32보드를 연결하고 실행한다.
 
 
 
@@ -33,7 +33,7 @@ https://user-images.githubusercontent.com/63302658/224357627-9c58b12d-cb8a-4a38-
 
 
 
-# 실습 오류
+## 실습 오류
 
 esp32 내부 led 점멸 실습을 하는 중에 아두이노가 제대로 실행되지 않는 오류가 있었다.
 알고 보니 관련 드라이버가 설치가 안되어 있었다. 
