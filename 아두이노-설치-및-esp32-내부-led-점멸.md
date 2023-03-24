@@ -1,12 +1,12 @@
 # 실습
 
-## 1. 아두이노를 설치를 한다.
-###  아두이노 설치
+## 1. 아두이노 설치
+###  아두이노를 설치를 한다.
 ![화면 캡처 2023-03-11 003612](https://user-images.githubusercontent.com/63302658/224358212-ee266f26-92be-40da-aaac-bfe210aeaa8b.png)
 https://www.arduino.cc/
 
-## 2. 아두이노 설정을 한다.
-###  설정
+## 2. 설정
+###  아두이노 설정을 한다.
 file > preferences > 링크 넣기
 
 ![화면 캡처 2023-03-11 011010](https://user-images.githubusercontent.com/63302658/224367975-846182a1-c094-4205-96d2-387c58a1f443.png)
@@ -15,13 +15,13 @@ tools > board > boardsmanager > esp32 install
 
 ![화면 캡처 2023-03-11 012443](https://user-images.githubusercontent.com/63302658/224369305-b59d3e38-d7c7-4f22-a6a0-bba20041dff8.png)
 
-## 3. 아두이노에 아래 코드를 입력한다.
-###  코드
+## 3. 코드
+###  아두이노에 아래 코드를 입력한다.
 <img width="476" alt="KakaoTalk_20230310_192851128" src="https://user-images.githubusercontent.com/63302658/224357881-03ce2db4-8c2d-4ffb-b9a0-e93731cef36f.png">
 
-## 4. esp32보드를 연결하고 실행한다.
+## 4. 결과
 
-###  결과
+###  esp32보드를 연결하고 실행한다.
 
 
 
