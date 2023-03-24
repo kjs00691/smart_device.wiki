@@ -22,7 +22,7 @@ esp32를 브레드보드에 꽂고 GND를 led -에 연결한다. 22번을 저항
 
 
 
-## 실습결과
+## 결과
 
 https://user-images.githubusercontent.com/63302658/226081249-06271130-1942-4df2-9eae-ca12659a2ef1.mp4
 
