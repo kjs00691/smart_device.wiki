@@ -21,9 +21,12 @@ tools > board > boardsmanager > esp32 install
 
 https://user-images.githubusercontent.com/63302658/224357627-9c58b12d-cb8a-4a38-8626-bea3863682d7.mp4
 
-## 실습 중 안됐던 점
+
+
+## 실습 오류
 
 esp32 내부 led 점멸 실습을 하는 중에 아두이노가 제대로 실행되지 않는 오류가 있었다.
 알고 보니 관련 드라이버가 설치가 안되어 있었다. 
 관련 드라이버를 구글에 검색해 설치해주고 실행하니 제대로 실행되었다. 
+<img width="309" alt="화면 캡처 2023-03-24 145213" src="https://user-images.githubusercontent.com/63302658/227436072-3050818f-c003-4d38-8cb4-1fbc3ed4c9a6.png">
 
