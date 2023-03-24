@@ -1,5 +1,3 @@
-# 실습
-
 ## 아두이노 설치
 ###  아두이노를 설치를 한다.
 ![화면 캡처 2023-03-11 003612](https://user-images.githubusercontent.com/63302658/224358212-ee266f26-92be-40da-aaac-bfe210aeaa8b.png)
