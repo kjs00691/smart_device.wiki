@@ -21,14 +21,15 @@ led가 따로 점멸하는코드
 
 ## 결과
 
-led가 같이 점멸하는 영상
 
 
 https://user-images.githubusercontent.com/63302658/227455346-f0d174e3-e2a5-4783-9dd4-f13b9b6afb82.mp4
 
 
-led가 따로 점멸하는 영상
+led가 같이 점멸하는 영상
+
 
 https://user-images.githubusercontent.com/63302658/227455582-1907bbf9-e994-4e50-94d7-d95af93b4c07.mp4
 
 
+led가 따로 점멸하는 영상
