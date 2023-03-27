@@ -9,15 +9,20 @@ led의 -에는 esp32의 GND에 연결해준다.
 
 ## 코드
 
+
+<img width="303" alt="화면 캡처 2023-03-27 101005" src="https://user-images.githubusercontent.com/63302658/227817697-5b5fc714-93ff-4b69-9110-52d1f3c815a0.png">
+
+
+
 led가 같이 점멸하는 코드
 
 
-<img width="322" alt="KakaoTalk_20230324_162003430" src="https://user-images.githubusercontent.com/63302658/227452416-8e03056a-2dcc-4821-996a-e8f08c2548ca.png">
+
+<img width="283" alt="화면 캡처 2023-03-27 100512" src="https://user-images.githubusercontent.com/63302658/227817515-caa55e13-280a-4c86-b6f4-072384a97f52.png">
+
 
 led가 따로 점멸하는코드
 
-
-<img width="294" alt="화면 캡처 2023-03-24 163424" src="https://user-images.githubusercontent.com/63302658/227455202-e63c68b3-851e-4806-9e82-a3de4fcd343b.png">
 
 ## 결과
 
