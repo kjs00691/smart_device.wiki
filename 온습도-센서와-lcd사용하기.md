@@ -159,26 +159,27 @@ https://user-images.githubusercontent.com/63302658/229275122-d05c5882-a696-4f2d-
 <img width="288" alt="화면 캡처 2023-04-01 172403" src="https://user-images.githubusercontent.com/63302658/229274992-1a37a2e4-cd5a-465b-8862-1f5a36bee66d.png">
 
 아래는 위 코드에 대한 설명입니다
-#include <DHT.h> : DHT 라이브러리를 불러옵니다.
-#include <Wire.h> : I2C 통신 라이브러리인 Wire를 불러옵니다.
-#include <LiquidCrystal_I2C.h> : LiquidCrystal_I2C 라이브러리를 불러옵니다.
-#define DHTPIN 13 : DHT11 센서의 데이터 핀 번호를 13으로 정의합니다.
-#define DHTTYPE DHT11 : 사용할 DHT 센서의 타입을 DHT11으로 정의합니다.
-DHT dht(DHTPIN, DHTTYPE); : DHT 센서 객체를 생성합니다.
-LiquidCrystal_I2C lcd(0x27, 16, 2); : LCD 객체를 생성합니다. 주소는 0x27이며, 16x2 크기의 LCD를 사용합니다.
-void setup() : 초기화 함수입니다.
-Serial.begin(9600) : 시리얼 통신을 시작합니다.
-dht.begin() : DHT11 센서를 초기화합니다.
-lcd.init() : LCD를 초기화합니다.
-lcd.backlight() : LCD 백라이트를 켭니다.
-lcd.setCursor(0, 0) : LCD 커서를 (0, 0) 위치로 이동합니다.
-lcd.print("Temp: Hum: ") : LCD에 "Temp: Hum: "를 출력합니다. 뒤에 공백이 추가되어 있으므로 나중에 값이 출력될 위치를 잡을 수 있습니다.
-void loop() : 반복 실행 함수입니다.
-delay(2000) : 2초 간격으로 측정합니다.
-float temp = dht.readTemperature() : 온도 값을 읽어옵니다.
-float hum = dht.readHumidity() : 습도 값을 읽어옵니다.
-lcd.setCursor(5, 0) : LCD 커서를 (5, 0) 위치로 이동합니다. "Temp: " 다음의 위치입니다.
-lcd.print(temp, 1) : 온도 값을 1자리 소수점까지 출력합니다.
-lcd.setCursor(13, 0) : LCD 커서를 (13, 0) 위치로 이동합니다. "Hum: " 다음의 위치입니다.
-lcd.print(hum, 1) : 습도 값을 1자리 소수점까지 출력합니다.
+
+* #include <DHT.h> : DHT 라이브러리를 불러옵니다.
+* #include <Wire.h> : I2C 통신 라이브러리인 Wire를 불러옵니다.
+* #include <LiquidCrystal_I2C.h> : LiquidCrystal_I2C 라이브러리를 불러옵니다.
+* #define DHTPIN 13 : DHT11 센서의 데이터 핀 번호를 13으로 정의합니다.
+* #define DHTTYPE DHT11 : 사용할 DHT 센서의 타입을 DHT11으로 정의합니다.
+* DHT dht(DHTPIN, DHTTYPE); : DHT 센서 객체를 생성합니다.
+* LiquidCrystal_I2C lcd(0x27, 16, 2); : LCD 객체를 생성합니다. 주소는 0x27이며, 16x2 크기의 LCD를 사용합니다.
+* void setup() : 초기화 함수입니다.
+* Serial.begin(9600) : 시리얼 통신을 시작합니다.
+* dht.begin() : DHT11 센서를 초기화합니다.
+* lcd.init() : LCD를 초기화합니다.
+* lcd.backlight() : LCD 백라이트를 켭니다.
+* lcd.setCursor(0, 0) : LCD 커서를 (0, 0) 위치로 이동합니다.
+* lcd.print("Temp: Hum: ") : LCD에 "Temp: Hum: "를 출력합니다. 뒤에 공백이 추가되어 있으므로 나중에 값이 출력될 위치를 잡을 수 있습니다.
+* void loop() : 반복 실행 함수입니다.
+* delay(2000) : 2초 간격으로 측정합니다.
+* float temp = dht.readTemperature() : 온도 값을 읽어옵니다.
+* float hum = dht.readHumidity() : 습도 값을 읽어옵니다.
+* lcd.setCursor(5, 0) : LCD 커서를 (5, 0) 위치로 이동합니다. "Temp: " 다음의 위치입니다.
+* lcd.print(temp, 1) : 온도 값을 1자리 소수점까지 출력합니다.
+* lcd.setCursor(13, 0) : LCD 커서를 (13, 0) 위치로 이동합니다. "Hum: " 다음의 위치입니다.
+* lcd.print(hum, 1) : 습도 값을 1자리 소수점까지 출력합니다.
 
