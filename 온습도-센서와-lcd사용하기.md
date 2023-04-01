@@ -10,37 +10,9 @@ https://user-images.githubusercontent.com/63302658/229272733-b280b29d-8a87-4b01-
 
 
 ## 코드
-#include <DHT.h> // 온습도 실습코드
 
-#define DHTPIN 13          // DHT11 센서 연결 핀
-#define DHTTYPE DHT11     // DHT11 센서 사용
 
-DHT dht(DHTPIN, DHTTYPE); // DHT11 객체 생성
-
-void setup() {
-  Serial.begin(9600);    // 시리얼 통신 시작
-  dht.begin();           // DHT11 초기화
-}
-
-void loop() {
-  delay(2000);           // 2초 간격으로 측정
-
-  float temp = dht.readTemperature(); // 온도 측정
-  float hum = dht.readHumidity();     // 습도 측정
-
-  // 시리얼 모니터 출력
-  Serial.print("Temperature: ");
-  Serial.print(temp);
-  Serial.print(" °C, Humidity: ");
-  Serial.print(hum);
-  Serial.println(" %");
-
-  // 시각화 툴 출력
-  Serial.print("T:");
-  Serial.print(temp);
-  Serial.print(",H:");
-  Serial.println(hum);
-}
+<img width="314" alt="화면 캡처 2023-04-01 164341" src="https://user-images.githubusercontent.com/63302658/229272944-b094c4b7-c689-4b5d-9642-39963c0bd0a7.png">
 
 
 
@@ -48,20 +20,10 @@ void loop() {
 
 # lcd
 
-## 코
 
-#include <Wire.h>
-#include <LiquidCrystal_I2C.h>
+## 코드
 
-LiquidCrystal_I2C lcd(0x27, 16, 2);
 
-void setup() {
-  lcd.init();
-  lcd.backlight();
-  lcd.setCursor(0,0);
-  lcd.print("Hello, World!");
-}
+<img width="310" alt="화면 캡처 2023-04-01 164452" src="https://user-images.githubusercontent.com/63302658/229272991-31b43a3f-28e8-48d1-8548-d4dca7189c24.png">
 
-void loop() {
-  // Do nothing
-}
+
