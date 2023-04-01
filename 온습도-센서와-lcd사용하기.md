@@ -20,9 +20,13 @@ https://user-images.githubusercontent.com/63302658/229272733-b280b29d-8a87-4b01-
 아래는 코드의 각 부분에 대한 설명입니다.
 
 #include <DHT.h>
+
 #define DHTPIN 13
+
 #define DHTTYPE DHT11
+
 DHT dht(DHTPIN, DHTTYPE);
+
 
 * DHT 라이브러리를 불러옵니다.
 * #define으로 DHT11 센서가 연결된 핀 번호를 DHTPIN 상수로 정의합니다.
@@ -30,29 +34,46 @@ DHT dht(DHTPIN, DHTTYPE);
 * DHT 객체를 생성하고, DHTPIN과 DHTTYPE을 매개변수로 전달하여 초기화합니다.
 
 void setup() {
+
   Serial.begin(9600);
+
   dht.begin();
+
 }
 
 * setup() 함수에서는 시리얼 통신을 시작하고, DHT11 센서를 초기화합니다.
 
 void loop() {
+
   delay(2000);
 
+
   float temp = dht.readTemperature();
+
   float hum = dht.readHumidity();
 
+
   Serial.print("Temperature: ");
+
   Serial.print(temp);
+
   Serial.print(" °C, Humidity: ");
+
   Serial.print(hum);
+
   Serial.println(" %");
 
-  Serial.print("T:");
+
+  Serial.print("T:")
+
   Serial.print(temp);
+
   Serial.print(",H:");
+
   Serial.println(hum);
+
 }
+
 
 * loop() 함수에서는 2초 간격으로 온습도를 측정하고, 시리얼 모니터와 시각화 툴에 출력합니다.
 * delay(2000) 함수를 사용하여 2초 동안 기다립니다.
@@ -77,7 +98,9 @@ void loop() {
 아래는 코드의 각 부분에 대한 설명입니다.
 
 #include <Wire.h>
+
 #include <LiquidCrystal_I2C.h>
+
 
 * Wire 라이브러리와 LiquidCrystal_I2C 라이브러리를 불러옵니다.
 
@@ -89,11 +112,17 @@ LiquidCrystal_I2C lcd(0x27, 16, 2);
 * 세 번째 인자인 2는 LCD 화면의 행 수를 지정합니다.
 
 void setup() {
+
   lcd.init();
+
   lcd.backlight();
+
   lcd.setCursor(0,0);
+
   lcd.print("Hello, World!");
+
 }
+
 
 * setup 함수에서는 LCD 모듈을 초기화하고 "Hello, World!"를 출력합니다.
 * lcd.init() 함수는 LCD 모듈을 초기화합니다.
@@ -102,7 +131,10 @@ void setup() {
 * lcd.print("Hello, World!") 함수는 "Hello, World!" 문자열을 출력합니다.
 
 void loop() {
+
   // Do nothing
+
 }
+
 * loop 함수는 아무것도 하지 않습니다.
 * 이 코드에서는 한 번만 "Hello, World!"를 출력하고 종료되므로, loop 함수는 필요하지 않습니다.
