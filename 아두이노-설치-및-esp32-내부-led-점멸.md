@@ -22,16 +22,16 @@ tools > board > boardsmanager > esp32 install
 이 코드는 ESP32 개발보드 내부에 있는 LED를 깜빡이는 코드입니다.
 
 
-# 먼저 int LED_BUILTIN = 2; 라인은 ESP32 개발보드 내부에 있는 LED의 핀 번호를 변수 LED_BUILTIN에 할당합니다.
-# 보통 ESP32의 내부 LED는 핀 번호 2번에 연결되어 있으므로, 해당 코드에서는 변수 LED_BUILTIN에 2를 할당하고 있습니다.
+* 먼저 int LED_BUILTIN = 2; 라인은 ESP32 개발보드 내부에 있는 LED의 핀 번호를 변수 LED_BUILTIN에 할당합니다.
+* 보통 ESP32의 내부 LED는 핀 번호 2번에 연결되어 있으므로, 해당 코드에서는 변수 LED_BUILTIN에 2를 할당하고 있습니다.
 
 
-# void setup() 함수에서는 pinMode(LED_BUILTIN, OUTPUT); 구문을 사용하여, LED_BUILTIN 핀을 출력으로 설정합니다.
-# 이 구문을 통해 ESP32의 GPIO 핀이 출력용으로 사용될 수 있도록 설정됩니다.
+* void setup() 함수에서는 pinMode(LED_BUILTIN, OUTPUT); 구문을 사용하여, LED_BUILTIN 핀을 출력으로 설정합니다.
+* 이 구문을 통해 ESP32의 GPIO 핀이 출력용으로 사용될 수 있도록 설정됩니다.
 
 
-# void loop() 함수에서는 digitalWrite(LED_BUILTIN, HIGH); 구문으로 LED를 켜고, delay(1000); 구문으로 1초간 대기한 뒤, digitalWrite(LED_BUILTIN, LOW); 구문으로 LED를 끄고, 다시 1초간 대기합니다.
-# 이렇게 켜졌다 꺼졌다를 반복하면, LED가 깜빡이는 것을 볼 수 있습니다.
+* void loop() 함수에서는 digitalWrite(LED_BUILTIN, HIGH); 구문으로 LED를 켜고, delay(1000); 구문으로 1초간 대기한 뒤, digitalWrite(LED_BUILTIN, LOW); 구문으로 LED를 끄고, 다시 1초간 대기합니다.
+* 이렇게 켜졌다 꺼졌다를 반복하면, LED가 깜빡이는 것을 볼 수 있습니다.
 
 ## 결과
 
