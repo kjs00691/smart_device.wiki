@@ -1,5 +1,6 @@
 # 온습도 센서
 
+## 결과
 
 ![KakaoTalk_20230401_163859640_02](https://user-images.githubusercontent.com/63302658/229272710-cfce3f5e-ea00-4cb0-9f43-004206b64c9a.jpg)
 
@@ -86,6 +87,9 @@ void loop() {
 
 # lcd
 
+##결과
+![KakaoTalk_20230401_163859640_01](https://user-images.githubusercontent.com/63302658/229275156-957bfe25-a453-4cb6-b678-583e40b9a72c.jpg)
+
 
 ## 코드
 
@@ -138,3 +142,20 @@ void loop() {
 
 * loop 함수는 아무것도 하지 않습니다.
 * 이 코드에서는 한 번만 "Hello, World!"를 출력하고 종료되므로, loop 함수는 필요하지 않습니다.
+
+
+# lcd에 온습도 출력하기
+
+## 결과
+
+![KakaoTalk_20230401_172709179](https://user-images.githubusercontent.com/63302658/229275094-3d4986f3-ceac-47e9-bf62-d4508c3f2e45.jpg)
+
+
+https://user-images.githubusercontent.com/63302658/229275122-d05c5882-a696-4f2d-ad73-21f681bf61f3.mp4
+
+
+
+## 코드
+<img width="288" alt="화면 캡처 2023-04-01 172403" src="https://user-images.githubusercontent.com/63302658/229274992-1a37a2e4-cd5a-465b-8862-1f5a36bee66d.png">
+
+
