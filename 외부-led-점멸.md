@@ -9,10 +9,7 @@ LED는 전자 (마이너스 성질)이 많은 N형 (－ : negative) 반도체와
 전기 에너지를 일단 열 에너지로 변환하고, 그 후 빛 에너지로 변환하는 기존의 광원에 비해, 전기 에너지를 직접 빛 에너지로 변환하기 때문에 전기 에너지가 낭비되지 않아 고효율의 빛을 얻을 수 있습니다.
 
 
-<img width="421" alt="화면 캡처 2023-04-08 212448" src="https://user-images.githubusercontent.com/63302658/230720940-aec09c3d-98c7-4362-a9e1-9fe71f81d622.png">
-
-
-![다운로드](https://user-images.githubusercontent.com/63302658/230721071-cc28a3e8-01d9-4d69-a319-5d7f81f971ec.jpg)
+<img width="421" alt="화면 캡처 2023-04-08 212448" src="https://user-images.githubusercontent.com/63302658/230720940-aec09c3d-98c7-4362-a9e1-9fe71f81d622.png"> ![다운로드](https://user-images.githubusercontent.com/63302658/230721071-cc28a3e8-01d9-4d69-a319-5d7f81f971ec.jpg)
 
 
 ## esp32 pin map
