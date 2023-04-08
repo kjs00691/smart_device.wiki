@@ -99,6 +99,10 @@ void loop() {
 이렇게 작성된 코드를 실행하면, 시리얼 모니터와 시각화 툴에서 온도와 습도 값을 확인할 수 있습니다.
 
 # lcd
+
+![images (1)](https://user-images.githubusercontent.com/63302658/230721834-15910a3c-795a-4053-be20-9cf9f97b3012.jpg)
+
+
 I2C LCD는 I2C(Inter-Integrated Circuit) 버스 프로토콜을 사용하여 연결되는 LCD 모듈을 의미합니다. I2C 프로토콜은 두 개의 선으로 데이터와 클럭을 전송하는 통신 규약으로, 마이크로컨트롤러와 다양한 센서 및 디바이스 간의 통신에 많이 사용됩니다.
 
 
