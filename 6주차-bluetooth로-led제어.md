@@ -23,3 +23,29 @@ ESP32는 아두이노(Arduino) IDE와 같은 개발 도구에서 쉽게 프로�
 5. 간섭: 다른 무선 기기와의 간섭이 발생할 수 있으므로, 가능한 다른 무선 기기와의 간격을 유지하고, 무선 기기를 사용할 때에는 상호 간섭이 없도록 조치해야 합니다.
 
 이러한 주의사항을 지켜 블루투스 기능을 사용한다면, 안전하고 효율적인 사용이 가능할 것입니다.
+
+## bluetooth로 led 제어하기
+
+play 스토어에서 Serial Bluetooth Terminal 이란 앱을 설치한다
+
+![KakaoTalk_20230421_223013247](https://user-images.githubusercontent.com/63302658/233648676-26aaa88d-81b0-4e2f-9c2e-944f2d9e912d.jpg)
+
+스마트폰 bluetooth에서 esp32 연결
+![KakaoTalk_20230421_222756055_02](https://user-images.githubusercontent.com/63302658/233648987-f7677b7f-3173-4bce-839d-e4c401a3b43b.jpg)
+
+앱에서 esp32 연결
+![KakaoTalk_20230421_222756055_01](https://user-images.githubusercontent.com/63302658/233649139-d083d84d-8cde-4936-81ca-6480afcb43b0.jpg)
+
+코드
+<img width="400" alt="화면 캡처 2023-04-21 223453" src="https://user-images.githubusercontent.com/63302658/233649375-264ad0f1-6c4f-42ac-808f-b96d2530eae2.png">
+
+코드를 업로드하고 실행
+1을 입력하면 불이 켜지고
+0을 입력하면 불이 꺼진다
+![KakaoTalk_20230421_222756055](https://user-images.githubusercontent.com/63302658/233649454-8cc0dace-3152-437a-8b61-678a5f8fc033.jpg)
+
+
+![KakaoTalk_20230421_222756055_03](https://user-images.githubusercontent.com/63302658/233649564-186e37fe-775a-4095-b083-dfd44111a517.jpg)
+
+
+
