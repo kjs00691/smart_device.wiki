@@ -41,7 +41,6 @@ $2b$08$LZ/7rbIB26wVsX1i0G00ne5ljRdgHbO54KzrI6VbKYVPMMkNsYNem
 
 
   adminAuth: {
-
     type: "credentials",
 
     users: [{
@@ -53,7 +52,6 @@ $2b$08$LZ/7rbIB26wVsX1i0G00ne5ljRdgHbO54KzrI6VbKYVPMMkNsYNem
       permissions: "*"
 
     }]
-
   },
 
 
