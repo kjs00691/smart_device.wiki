@@ -46,7 +46,7 @@ $2b$08$LZ/7rbIB26wVsX1i0G00ne5ljRdgHbO54KzrI6VbKYVPMMkNsYNem
 8. 노드레드 설치폴더 settings.js 수정
 
 
-  adminAuth: {
+adminAuth: {
 
     type: "credentials",
 
@@ -60,7 +60,7 @@ $2b$08$LZ/7rbIB26wVsX1i0G00ne5ljRdgHbO54KzrI6VbKYVPMMkNsYNem
 
     }]
 
-  },
+},
 
 
 
