@@ -14,6 +14,16 @@ tools > board > boardsmanager > esp32 install
 ![화면 캡처 2023-03-11 012443](https://user-images.githubusercontent.com/63302658/224369305-b59d3e38-d7c7-4f22-a6a0-bba20041dff8.png)
 
 
+## esp32
+
+ESP32는 Espressif Systems에서 개발한 저전력 WiFi 및 Bluetooth 모듈입니다. 이 모듈은 아날로그 및 디지털 입력 및 출력을 제공하며, 센서, 액추에이터, 모터 등의 다양한 기기를 제어할 수 있습니다.
+
+ESP32는 32비트 듀얼코어 Tensilica Xtensa LX6 마이크로프로세서와 520KB의 SRAM 및 4MB의 플래시 메모리를 갖추고 있습니다. 또한, Wi-Fi 및 Bluetooth 기능, AES 하드웨어 암호화 및 디코딩 기능 등이 내장되어 있어 IoT 기기 및 다양한 임베디드 시스템에서 사용할 수 있습니다.
+
+ESP32는 아두이노 IDE와 Micropython, Espressif의 IoT 개발 플랫폼인 ESP-IDF 등 다양한 개발 툴과 프로그래밍 언어를 지원합니다. 또한, ESP32는 저전력 모드를 지원하여 배터리 작동 기기나 이동성 있는 IoT 기기 등에 적합합니다.
+
+ESP32는 저비용, 저전력, 고성능 등의 장점을 갖춘 IoT 시스템에서 광범위하게 사용되고 있으며, IoT 및 임베디드 개발 분야에서 매우 인기 있는 모듈 중 하나입니다.
+
 
 
 ## esp32 사용시 주의사함
