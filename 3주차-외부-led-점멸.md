@@ -29,15 +29,16 @@ LED는 전자 (마이너스 성질)이 많은 N형 (－ : negative) 반도체와
 
 
 ## esp32 pin map
+<img width="400" src="https://user-images.githubusercontent.com/63302658/226081378-d42d2c00-29f8-4aa8-adb5-5e5079d0db84.jpg"/>
 
-![esp32](https://user-images.githubusercontent.com/63302658/226081378-d42d2c00-29f8-4aa8-adb5-5e5079d0db84.jpg)
 
 
 ## 실습
 esp32를 브레드보드에 꽂고 GND를 led -에 연결한다. 22번을 저항을 달고 led +에 연결한다.
 
 
-![KakaoTalk_20230324_155229519](https://user-images.githubusercontent.com/63302658/227447183-33e99a4d-7da3-4bd5-88d9-de85ccb6785f.jpg)
+
+<img width="400" src="https://user-images.githubusercontent.com/63302658/227447183-33e99a4d-7da3-4bd5-88d9-de85ccb6785f.jpg"/>
 
 
 ## 코드
