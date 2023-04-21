@@ -33,8 +33,8 @@
 
 
 ## 결과
+<img width="400" src="https://user-images.githubusercontent.com/63302658/229272710-cfce3f5e-ea00-4cb0-9f43-004206b64c9a.jpg"/>
 
-![KakaoTalk_20230401_163859640_02](https://user-images.githubusercontent.com/63302658/229272710-cfce3f5e-ea00-4cb0-9f43-004206b64c9a.jpg)
 
 
 
@@ -221,8 +221,8 @@ void loop() {
 
 ## 결과
 
-![KakaoTalk_20230401_172709179](https://user-images.githubusercontent.com/63302658/229275094-3d4986f3-ceac-47e9-bf62-d4508c3f2e45.jpg)
 
+<img width="400" src="https://user-images.githubusercontent.com/63302658/229275094-3d4986f3-ceac-47e9-bf62-d4508c3f2e45.jpg"/>
 
 https://user-images.githubusercontent.com/63302658/229275122-d05c5882-a696-4f2d-ad73-21f681bf61f3.mp4
 
