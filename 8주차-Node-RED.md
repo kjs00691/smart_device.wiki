@@ -108,6 +108,9 @@ http://127.0.0.1:1800
 설치가능한 노드에서 node-red-dashboard를 검색하고 설치한
 <img width="533" alt="화면 캡처 2023-04-21 215911" src="https://user-images.githubusercontent.com/63302658/233643226-37ff44ee-5b13-4f47-a920-b502a10aae37.png">
 
+### slider gague 사용
+<img width="422" alt="화면 캡처 2023-04-21 220145" src="https://user-images.githubusercontent.com/63302658/233643532-1a8a4db4-d371-4950-9f83-6cb92d60ff77.png">
+<img width="561" alt="화면 캡처 2023-04-21 220222" src="https://user-images.githubusercontent.com/63302658/233643544-6b422753-8994-4c7d-a03d-ea97e4f0137e.png">
 
 
 ## 실행 오류
