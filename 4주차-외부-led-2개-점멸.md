@@ -14,8 +14,8 @@
 
 
 ## 실습
+<img width="400" src="https://user-images.githubusercontent.com/63302658/227452480-0b45d8c1-7b55-4ba6-b1b9-bbb6bbca763a.jpg"/>
 
-![KakaoTalk_20230324_161915408](https://user-images.githubusercontent.com/63302658/227452480-0b45d8c1-7b55-4ba6-b1b9-bbb6bbca763a.jpg)
 
 led의 -에는 esp32의 GND에 연결해준다.
 
