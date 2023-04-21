@@ -69,3 +69,11 @@ play 스토어에서 Serial Bluetooth Terminal 이란 앱을 설치한다
 
 <img width="500" src="https://user-images.githubusercontent.com/63302658/233649564-186e37fe-775a-4095-b083-dfd44111a517.jpg"/>
 
+## 실습후기
+우리 일상에 익숙한 bluetooth를 이용하여 led를 제어하는 실습을 해보았습니다.
+
+처음에 esp32를 연결할 때 스마트폰 자체에서 esp32와 먼저 연결하고 앱에서 연결해야 하는데 앱에서부터 연결하는 줄 알고 약간 애를 먹었습니다. 
+
+코드 작성과 브레드 보드 연결 등 그 외에는 간단한 실습이었어서 크게 문제는 없었습니다.
+
+
