@@ -26,6 +26,8 @@ ESP32는 아두이노(Arduino) IDE와 같은 개발 도구에서 쉽게 프로�
 
 ## bluetooth로 led 제어하기
 
+### 설치 및 연결
+
 play 스토어에서 Serial Bluetooth Terminal 이란 앱을 설치한다
 
 ![KakaoTalk_20230421_223013247](https://user-images.githubusercontent.com/63302658/233648676-26aaa88d-81b0-4e2f-9c2e-944f2d9e912d.jpg)
@@ -40,6 +42,7 @@ play 스토어에서 Serial Bluetooth Terminal 이란 앱을 설치한다
 
 ![KakaoTalk_20230421_222756055_01](https://user-images.githubusercontent.com/63302658/233649139-d083d84d-8cde-4936-81ca-6480afcb43b0.jpg)
 
+### 코드 및 실행결과
 
 <img width="400" alt="화면 캡처 2023-04-21 223453" src="https://user-images.githubusercontent.com/63302658/233649375-264ad0f1-6c4f-42ac-808f-b96d2530eae2.png">
 
