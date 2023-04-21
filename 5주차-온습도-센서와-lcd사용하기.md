@@ -160,7 +160,8 @@ I2C LCD 모듈은 다양한 프로젝트에서 사용됩니다. 예를 들어, �
 
 
 ## 결과
-![KakaoTalk_20230401_163859640_01](https://user-images.githubusercontent.com/63302658/229275156-957bfe25-a453-4cb6-b678-583e40b9a72c.jpg)
+<img width="400" src="https://user-images.githubusercontent.com/63302658/229275156-957bfe25-a453-4cb6-b678-583e40b9a72c.jpg"/>
+
 
 
 ## 코드
