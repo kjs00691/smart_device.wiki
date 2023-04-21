@@ -29,7 +29,7 @@ LED는 전자 (마이너스 성질)이 많은 N형 (－ : negative) 반도체와
 
 
 ## esp32 pin map
-<img width="400" src="https://user-images.githubusercontent.com/63302658/226081378-d42d2c00-29f8-4aa8-adb5-5e5079d0db84.jpg"/>
+<img width="600" src="https://user-images.githubusercontent.com/63302658/226081378-d42d2c00-29f8-4aa8-adb5-5e5079d0db84.jpg"/>
 
 
 
