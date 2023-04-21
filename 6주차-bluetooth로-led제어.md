@@ -9,7 +9,7 @@ ESP32는 Espressif Systems에서 개발한 저전력 마이크로컨트롤러이
 
 ESP32는 아두이노(Arduino) IDE와 같은 개발 도구에서 쉽게 프로그래밍이 가능하며, 블루투스 라이브러리도 제공되어 블루투스 통신을 쉽게 구현할 수 있습니다.
 
-## bluetooth 사용 시 주의 사항
+# bluetooth 사용 시 주의 사항
 블루투스 기능을 사용할 때 주의해야 할 몇 가지 사항이 있습니다.
 
 1. 블루투스 버전: 블루투스 버전에 따라 호환성이 다를 수 있으므로, 사용하려는 기기의 블루투스 버전을 확인하고, 호환 가능한 기기를 선택해야 합니다.
@@ -24,14 +24,15 @@ ESP32는 아두이노(Arduino) IDE와 같은 개발 도구에서 쉽게 프로�
 
 이러한 주의사항을 지켜 블루투스 기능을 사용한다면, 안전하고 효율적인 사용이 가능할 것입니다.
 
-## bluetooth로 led 제어하기
+# bluetooth로 led 제어하기
 
-### 설치 및 연결
+## 설치 및 연결
 
 play 스토어에서 Serial Bluetooth Terminal 이란 앱을 설치한다
 
 
 <img width="300" src="https://user-images.githubusercontent.com/63302658/233648676-26aaa88d-81b0-4e2f-9c2e-944f2d9e912d.jpg"/>
+
 
 스마트폰 bluetooth에서 esp32 연결
 
@@ -45,9 +46,11 @@ play 스토어에서 Serial Bluetooth Terminal 이란 앱을 설치한다
 <img width="300" src="https://user-images.githubusercontent.com/63302658/233649139-d083d84d-8cde-4936-81ca-6480afcb43b0.jpg"/>
 
 
-### 코드 및 실행결과
+## 코드 및 실행결과
+
 
 <img width="300" alt="화면 캡처 2023-04-21 223453" src="https://user-images.githubusercontent.com/63302658/233649375-264ad0f1-6c4f-42ac-808f-b96d2530eae2.png">
+
 
 코드를 업로드하고 실행
 
@@ -55,7 +58,10 @@ play 스토어에서 Serial Bluetooth Terminal 이란 앱을 설치한다
 
 
 <img width="300" src="https://user-images.githubusercontent.com/63302658/233649454-8cc0dace-3152-437a-8b61-678a5f8fc033.jpg"/>
+
+
 1을 입력하면 불이 켜지고
+
 
 0을 입력하면 불이 꺼진다
 
