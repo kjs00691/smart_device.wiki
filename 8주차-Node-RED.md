@@ -85,6 +85,15 @@ http://127.0.0.1:1800
 <img width="599" alt="화면 캡처 2023-04-21 201138" src="https://user-images.githubusercontent.com/63302658/233623192-7525e1c5-9443-4eb1-8ceb-4a611be46167.png">
 
 
+## dashboard
+### dashboard 설치
+우측상단에 세줄모양을 클릭하고 팔렛트 관리에 들어간다
+<img width="338" alt="화면 캡처 2023-04-21 215957" src="https://user-images.githubusercontent.com/63302658/233643035-9b8944f3-b459-405f-b942-e9d3edd10eb0.png">
+
+설치가능한 노드에서 node-red-dashboard를 검색하고 설치한
+<img width="533" alt="화면 캡처 2023-04-21 215911" src="https://user-images.githubusercontent.com/63302658/233643226-37ff44ee-5b13-4f47-a920-b502a10aae37.png">
+
+
 ## 실행 오류
 <img width="735" alt="화면 캡처 2023-04-21 194840" src="https://user-images.githubusercontent.com/63302658/233623857-04449f39-b5cf-4633-bfa6-caa8aa894887.png">
 설치 4번 단계를 실행하는데 제대로 실행이 안된 것 같다.
@@ -105,3 +114,4 @@ http://127.0.0.1:1800
 * 자신만의 UI를 제작할 수 잇다. (커스터 마이징)
 * 잘 정리된 개발 가이드 제공
 * 필요한 노드를 직접 제작할 수 있다.
+
