@@ -41,6 +41,7 @@ $2b$08$LZ/7rbIB26wVsX1i0G00ne5ljRdgHbO54KzrI6VbKYVPMMkNsYNem
 
 
   adminAuth: {
+
     type: "credentials",
 
     users: [{
@@ -52,6 +53,7 @@ $2b$08$LZ/7rbIB26wVsX1i0G00ne5ljRdgHbO54KzrI6VbKYVPMMkNsYNem
       permissions: "*"
 
     }]
+
   },
 
 
@@ -72,3 +74,8 @@ http://127.0.0.1:1800
 
 
 <img width="599" alt="화면 캡처 2023-04-21 201138" src="https://user-images.githubusercontent.com/63302658/233623192-7525e1c5-9443-4eb1-8ceb-4a611be46167.png">
+
+
+## 실행 오류
+<img width="735" alt="화면 캡처 2023-04-21 194840" src="https://user-images.githubusercontent.com/63302658/233623857-04449f39-b5cf-4633-bfa6-caa8aa894887.png">
+설치 4번 단계를 실행하는데 제대로 실행이 안된 것 같다.
