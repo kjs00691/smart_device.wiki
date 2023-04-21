@@ -10,9 +10,11 @@
 c:\windows\System32
 
 
+
 3. 노드레드설치
 
 npm install -g --unsafe-perm node-red
+
 
 
 4. 윈도우즈용 파이선, 비주얼스튜디오관련 의존성 처리
@@ -20,9 +22,11 @@ npm install -g --unsafe-perm node-red
 npm install --global --production windows-build-tools
 
 
+
 5. 웹에디터의 관리자비밀번호 설정
 
 npm install -g --unsafe-perm node-red-admin
+
 
 
 6. 실행확인후 종료(사용자계정내 노드레드 폴더생성)
@@ -30,11 +34,13 @@ npm install -g --unsafe-perm node-red-admin
 node-red
 
 
+
 7. 비밀번호등록-해시값복사
 
 node-red-admin hash-pw
 
 $2b$08$LZ/7rbIB26wVsX1i0G00ne5ljRdgHbO54KzrI6VbKYVPMMkNsYNem
+
 
 
 8. 노드레드 설치폴더 settings.js 수정
@@ -58,15 +64,18 @@ $2b$08$LZ/7rbIB26wVsX1i0G00ne5ljRdgHbO54KzrI6VbKYVPMMkNsYNem
 
 
 
+
 9. 노드레드 재실행
 
 node-red
 
 
 
+
 10. 웹에디터 접속
 
 http://127.0.0.1:1800
+
 
 
 
