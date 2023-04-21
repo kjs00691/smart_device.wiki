@@ -98,3 +98,8 @@ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers
 
 
 <img width="309" alt="화면 캡처 2023-03-24 145213" src="https://user-images.githubusercontent.com/63302658/227436072-3050818f-c003-4d38-8cb4-1fbc3ed4c9a6.png">
+
+## 실습 후기
+
+이번 실습을 통해ESP32를 이용하여 내부 LED를 점멸하는 방법을 배웠습니다. 이를 통해 ESP32의 GPIO 핀 제어에 대해 이해할 수 있었고, 아두이노IDE를 활용하여 간단하게 프로그래밍해 볼 수 있었습니다.
+이번 실습을 통해 다양한iot프로젝트를 구현해볼 수 있는 기초적인 스킬을 배웠으니 앞으로 더욱 많은 프로젝트를 시도해보면서 실력을 쌓도록 노력할 것입니다. 
