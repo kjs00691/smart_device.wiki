@@ -58,3 +58,8 @@ delay(2000);
 <img width="593" alt="화면 캡처 2023-05-20 233723" src="https://github.com/kjs00691/smart_device/assets/63302658/2830a6fa-7b94-493f-bb86-93d590c7ea94">
 
 
+문제점
+시리얼 모니터에 습도가 제대로 표시 되지 않는 문제점이 있었다
+<img width="472" alt="image" src="https://github.com/kjs00691/smart_device/assets/63302658/eb252b9f-b0ba-4155-8479-6482ddf9875d">
+chat gpt에 찾아본 결과 
+<img width="557" alt="화면 캡처 2023-05-20 235029" src="https://github.com/kjs00691/smart_device/assets/63302658/6152994d-5655-4c87-a130-11503a841b8e">
