@@ -18,10 +18,10 @@ float temp1,humid1;
 char temp[10]; // temp, humid 를 문자열로 합쳐서 전송하기 위한 변수 정의
 char humid[10];
 EspMQTTClient client(
-"U+Net60C4", // SSID
-"951GF@1B38", // PW
+"", // SSID
+"", // PW
 "mqtt-dashboard.com", // MQTT Broker 서버 IP
-"clientId-e8SddD2uou", // 클라이언트 이름
+"smartdevice1", // 클라이언트 이름
 1883// MQTT 포트번호
 );
 //WiFiClient client;
