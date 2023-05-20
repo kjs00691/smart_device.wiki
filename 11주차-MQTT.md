@@ -60,7 +60,10 @@ delay(2000);
 
 ## 문제점
 시리얼 모니터에 습도가 제대로 표시 되지 않는 문제점이 있었다
+<br>
 <img width="472" alt="image" src="https://github.com/kjs00691/smart_device/assets/63302658/eb252b9f-b0ba-4155-8479-6482ddf9875d">
-chat gpt에 찾아본 결과 Serial 통신의 속도 설정이 일치하지 않아서 발생하는 문제였다.
+<br>
+chat gpt에 물어보니 Serial 통신의 속도 설정이 일치하지 않아서 발생하는 문제였다.
 9600으로 바꿔주니 해결되었다.
+<br>
 <img width="557" alt="화면 캡처 2023-05-20 235029" src="https://github.com/kjs00691/smart_device/assets/63302658/6152994d-5655-4c87-a130-11503a841b8e">
