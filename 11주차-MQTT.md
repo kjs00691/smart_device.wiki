@@ -47,7 +47,7 @@ Serial.print(F("Temperature : "));
 Serial.println(temp1);
 client.publish("temp", temp);
 client.publish("humid", humid);
-delay(5000);
+delay(2000);
 }
 
 
