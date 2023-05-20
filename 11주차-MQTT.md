@@ -50,6 +50,11 @@ client.publish("humid", humid);
 delay(2000);
 }
 
-
-
 </pre>
+<img width="576" alt="화면 캡처 2023-05-20 233652" src="https://github.com/kjs00691/smart_device/assets/63302658/20986b59-bf0d-47b0-9ff6-ed1198c107a8">
+<br>
+<img width="379" alt="화면 캡처 2023-05-20 233709" src="https://github.com/kjs00691/smart_device/assets/63302658/f8bdea0f-2644-4d5f-85db-f949b7390dc4">
+<br>
+<img width="593" alt="화면 캡처 2023-05-20 233723" src="https://github.com/kjs00691/smart_device/assets/63302658/2830a6fa-7b94-493f-bb86-93d590c7ea94">
+
+
