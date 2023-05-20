@@ -59,6 +59,7 @@ delay(2000);
 
 
 ## 문제점
+### 1.
 시리얼 모니터에 습도가 제대로 표시 되지 않는 문제점이 있었다.
 <br>
 <img width="472" alt="image" src="https://github.com/kjs00691/smart_device/assets/63302658/eb252b9f-b0ba-4155-8479-6482ddf9875d">
@@ -68,6 +69,7 @@ chat gpt에 물어보니 Serial 통신의 속도 설정이 일치하지 않아�
 <br>
 <img width="557" alt="화면 캡처 2023-05-20 235029" src="https://github.com/kjs00691/smart_device/assets/63302658/6152994d-5655-4c87-a130-11503a841b8e">
 <br>
+### 2.
 mqtt가 자꾸만 끊기는 문제가 있어서 이것 때문에 실습결과를 볼 수가 없어서 곤란하였다. 
 <br>
 이 문제의 해결은 다른학생의 보고서를 보고 알게 되었는데 delay시간을 짧게 주면 해결할 수 있다고 한다.<br>
