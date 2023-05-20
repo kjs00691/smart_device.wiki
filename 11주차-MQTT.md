@@ -7,7 +7,7 @@ http://www.hivemq.com/demos/websocket-client/
 <img width="628" alt="image" src="https://github.com/kjs00691/smart_device/assets/63302658/bdde27b9-68c3-4b58-9c5a-d131a1133b08">
 
 
-
+## 코드
 <pre>
 //#include <WiFi.h> //WIFI 라이브러리
 #include <EspMQTTClient.h> // PubSubclient 라이브러리를 포함한 ESP32 MQTT Client 라이브러리
@@ -51,6 +51,7 @@ delay(2000);
 }
 
 </pre>
+## 결과
 <img width="576" alt="화면 캡처 2023-05-20 233652" src="https://github.com/kjs00691/smart_device/assets/63302658/20986b59-bf0d-47b0-9ff6-ed1198c107a8">
 <br>
 <img width="379" alt="화면 캡처 2023-05-20 233709" src="https://github.com/kjs00691/smart_device/assets/63302658/f8bdea0f-2644-4d5f-85db-f949b7390dc4">
