@@ -4,7 +4,7 @@ http://www.mqtt-dashboard.com/
 
 
 http://www.hivemq.com/demos/websocket-client/
-<img width="787" alt="화면 캡처 2023-05-19 154401" src="https://github.com/kjs00691/smart_device/assets/63302658/b91b162f-6aec-45fb-934b-209270986fb8">
+<img width="628" alt="image" src="https://github.com/kjs00691/smart_device/assets/63302658/bdde27b9-68c3-4b58-9c5a-d131a1133b08">
 
 
 
