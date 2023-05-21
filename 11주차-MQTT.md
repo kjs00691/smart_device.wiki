@@ -85,4 +85,4 @@ https://github.com/kjs00691/smart_device/assets/63302658/2616a682-3962-4ed7-9434
 <br>
 이 문제의 해결은 다른학생의 보고서를 보고 알게 되었는데 delay시간을 짧게 주면 해결할 수 있다고 한다.
 <br>
-delay를 짧게 한 후 제대로 실행됨
+delay를 짧게 한 후 제대로 실행되었다.
