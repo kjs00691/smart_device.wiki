@@ -53,7 +53,7 @@ delay(2000);
 
 </pre>
 ### 라이브러리 매니저에서 EspMQTTClient 설치
-<br>
+
 <img width="151" alt="화면 캡처 2023-05-21 201121" src="https://github.com/kjs00691/smart_device/assets/63302658/290418bd-f7d5-487f-a9ef-f62cef4a6015">
 
 ## 결과
@@ -76,7 +76,6 @@ Serial 통신의 속도 설정이 일치하지 않아서 발생하는 문제였�
 
 
 ### 2. mqtt가 자꾸만 끊기는 문제가 발생
-<br>
 
 https://github.com/kjs00691/smart_device/assets/63302658/2616a682-3962-4ed7-9434-9cb9e218ff49
 
