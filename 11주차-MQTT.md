@@ -7,6 +7,7 @@ http://www.hivemq.com/demos/websocket-client/
 <img width="628" alt="image" src="https://github.com/kjs00691/smart_device/assets/63302658/bdde27b9-68c3-4b58-9c5a-d131a1133b08">
 
 
+
 ## 코드
 <pre>
 //#include <WiFi.h> //WIFI 라이브러리
@@ -51,6 +52,10 @@ delay(2000);
 }
 
 </pre>
+라이브러리 매니저에서 EspMQTTClient 설치
+<br>
+<img width="151" alt="화면 캡처 2023-05-21 201121" src="https://github.com/kjs00691/smart_device/assets/63302658/290418bd-f7d5-487f-a9ef-f62cef4a6015">
+
 ## 결과
 <img width="576" alt="화면 캡처 2023-05-20 233652" src="https://github.com/kjs00691/smart_device/assets/63302658/20986b59-bf0d-47b0-9ff6-ed1198c107a8">
 <br>
