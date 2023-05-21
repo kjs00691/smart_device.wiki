@@ -52,7 +52,7 @@ delay(2000);
 }
 
 </pre>
-라이브러리 매니저에서 EspMQTTClient 설치
+### 라이브러리 매니저에서 EspMQTTClient 설치
 <br>
 <img width="151" alt="화면 캡처 2023-05-21 201121" src="https://github.com/kjs00691/smart_device/assets/63302658/290418bd-f7d5-487f-a9ef-f62cef4a6015">
 
