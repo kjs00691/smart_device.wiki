@@ -42,6 +42,7 @@ delay(5000);
 }
 </pre>
 <img width="299" alt="화면 캡처 2023-05-27 161507" src="https://github.com/kjs00691/smart_device/assets/63302658/0de0ea6f-a9b2-44c2-9875-f59af0620603">
+
 ## mqtt노드를 설정해준다
 
 <img width="379" alt="화면 캡처 2023-05-27 155918" src="https://github.com/kjs00691/smart_device/assets/63302658/1b7b3cb5-f890-4722-ad80-78f7c36604ea">
