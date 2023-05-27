@@ -1,4 +1,4 @@
-## 코드
+# 코드
 <pre>
 //#include <WiFi.h> //WIFI 라이브러리
 #include <EspMQTTClient.h> // PubSubclient 라이브러리를 포함한 ESP32 MQTT Client 라이브러리
@@ -43,10 +43,12 @@ delay(5000);
 </pre>
 <img width="299" alt="화면 캡처 2023-05-27 161507" src="https://github.com/kjs00691/smart_device/assets/63302658/0de0ea6f-a9b2-44c2-9875-f59af0620603">
 <br>
-mqtt노드를 설정해준다
+## mqtt노드를 설정해준다
 <br>
 <img width="379" alt="화면 캡처 2023-05-27 155918" src="https://github.com/kjs00691/smart_device/assets/63302658/1b7b3cb5-f890-4722-ad80-78f7c36604ea">
 <Br>
+## 서버에 mqtt-dashboard.com를 입력
+<br>
 <img width="439" alt="화면 캡처 2023-05-27 155937" src="https://github.com/kjs00691/smart_device/assets/63302658/fd3e4dba-fec7-4430-a1ad-2ff3c5dd4562">
 <br>
 <img width="436" alt="화면 캡처 2023-05-27 160340" src="https://github.com/kjs00691/smart_device/assets/63302658/d19454cc-4e9f-4950-89c0-efd29b83295f">
