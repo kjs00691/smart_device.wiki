@@ -46,9 +46,9 @@ delay(5000);
 ## mqtt노드를 설정해준다
 <br>
 <img width="379" alt="화면 캡처 2023-05-27 155918" src="https://github.com/kjs00691/smart_device/assets/63302658/1b7b3cb5-f890-4722-ad80-78f7c36604ea">
-<Br>
+
 ## 서버에 mqtt-dashboard.com를 입력
-<br>
+
 <img width="439" alt="화면 캡처 2023-05-27 155937" src="https://github.com/kjs00691/smart_device/assets/63302658/fd3e4dba-fec7-4430-a1ad-2ff3c5dd4562">
 <br>
 <img width="436" alt="화면 캡처 2023-05-27 160340" src="https://github.com/kjs00691/smart_device/assets/63302658/d19454cc-4e9f-4950-89c0-efd29b83295f">
