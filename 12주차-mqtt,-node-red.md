@@ -50,7 +50,7 @@ delay(5000);
 ## 서버에 mqtt-dashboard.com를 입력
 
 <img width="439" alt="화면 캡처 2023-05-27 155937" src="https://github.com/kjs00691/smart_device/assets/63302658/fd3e4dba-fec7-4430-a1ad-2ff3c5dd4562">
-<br>
+## guage와 chart 추가
 <img width="436" alt="화면 캡처 2023-05-27 160340" src="https://github.com/kjs00691/smart_device/assets/63302658/d19454cc-4e9f-4950-89c0-efd29b83295f">
 <br>
 <img width="545" alt="화면 캡처 2023-05-27 161303" src="https://github.com/kjs00691/smart_device/assets/63302658/d0b37ae2-5074-4670-9b3d-86271ad039a7">
