@@ -44,7 +44,7 @@ delay(5000);
 </pre>
 <img width="299" alt="화면 캡처 2023-05-27 161507" src="https://github.com/kjs00691/smart_device/assets/63302658/0de0ea6f-a9b2-44c2-9875-f59af0620603">
 
-## mqtt노드 설정
+# mqtt노드 설정
 
 <img width="379" alt="화면 캡처 2023-05-27 155918" src="https://github.com/kjs00691/smart_device/assets/63302658/1b7b3cb5-f890-4722-ad80-78f7c36604ea">
 
@@ -52,10 +52,10 @@ delay(5000);
 
 <img width="439" alt="화면 캡처 2023-05-27 155937" src="https://github.com/kjs00691/smart_device/assets/63302658/fd3e4dba-fec7-4430-a1ad-2ff3c5dd4562">
 
-## guage와 chart 추가
+# guage와 chart 추가
 
 <img width="436" alt="화면 캡처 2023-05-27 160340" src="https://github.com/kjs00691/smart_device/assets/63302658/d19454cc-4e9f-4950-89c0-efd29b83295f">
 
-## 결과
+# 결과
 
 <img width="545" alt="화면 캡처 2023-05-27 161303" src="https://github.com/kjs00691/smart_device/assets/63302658/d0b37ae2-5074-4670-9b3d-86271ad039a7">
