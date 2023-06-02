@@ -75,7 +75,9 @@ Serial 통신의 속도 설정이 일치하지 않아서 발생하는 문제였�
 9600으로 바꿔주니 해결됨
 <br>
 <img width="557" alt="화면 캡처 2023-05-20 235029" src="https://github.com/kjs00691/smart_device/assets/63302658/6152994d-5655-4c87-a130-11503a841b8e">
-###+
+
+### +
+
 <img width="431" alt="화면 캡처 2023-06-02 153847" src="https://github.com/kjs00691/smart_device/assets/63302658/48e8c315-ae8f-4155-9644-3d7db88dd562">
 코드를 바꾸지 않고 밑줄 친 부분을 115200으로 바꿔주면 제대로 출력됨
 
