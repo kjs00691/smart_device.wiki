@@ -59,7 +59,9 @@ delay(2000);
 ## 결과
 <img width="576" alt="화면 캡처 2023-05-20 233652" src="https://github.com/kjs00691/smart_device/assets/63302658/20986b59-bf0d-47b0-9ff6-ed1198c107a8">
 <br>
-<img width="379" alt="화면 캡처 2023-05-20 233709" src="https://github.com/kjs00691/smart_device/assets/63302658/f8bdea0f-2644-4d5f-85db-f949b7390dc4">
+<img width="379" alt="화면 캡처 2023-05-20 233709" src="https://github.com/kjs00691/sm
+<img width="431" alt="화면 캡처 2023-06-02 153847" src="https://github.com/kjs00691/smart_device/assets/63302658/93bcc28d-706f-41f2-9eff-b082f8436bda">
+art_device/assets/63302658/f8bdea0f-2644-4d5f-85db-f949b7390dc4">
 <br>
 <img width="593" alt="화면 캡처 2023-05-20 233723" src="https://github.com/kjs00691/smart_device/assets/63302658/2830a6fa-7b94-493f-bb86-93d590c7ea94">
 
@@ -73,6 +75,9 @@ Serial 통신의 속도 설정이 일치하지 않아서 발생하는 문제였�
 9600으로 바꿔주니 해결됨
 <br>
 <img width="557" alt="화면 캡처 2023-05-20 235029" src="https://github.com/kjs00691/smart_device/assets/63302658/6152994d-5655-4c87-a130-11503a841b8e">
+###+
+<img width="431" alt="화면 캡처 2023-06-02 153847" src="https://github.com/kjs00691/smart_device/assets/63302658/48e8c315-ae8f-4155-9644-3d7db88dd562">
+코드를 바꾸지 않고 밑줄 친 부분을 115200으로 바꿔주면 제대로 출력됨
 
 
 ### 2. mqtt가 자꾸만 끊기는 문제가 발생
