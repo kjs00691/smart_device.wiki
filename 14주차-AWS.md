@@ -21,6 +21,7 @@ AWS의 주요 서비스로는 가상 서버를 제공하는 Amazon EC2, 안전�
 * 데이터 전송 비용: AWS는 데이터 전송에 대한 비용을 부과할 수 있습니다. 특히 대량의 데이터를 전송하거나 지리적으로 분산된 애플리케이션을 구축하는 경우 추가 비용이 발생할 수 있습니다.
 * 기술 지원 한계: AWS는 광범위한 기술 지원을 제공하지만, 사용자에게 고급 기술적인 지식과 경험이 필요한 경우에는 추가적인 지원이 필요할 수 있습니다.
 # 코드
+<pre>
 #include "secrets.h"
 #include <WiFiClientSecure.h>
 #include <MQTTClient.h>
@@ -104,3 +105,4 @@ void loop() {
   client.loop();
   delay(1000);
 }
+<pre>
