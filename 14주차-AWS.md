@@ -105,5 +105,13 @@ void loop() {
   client.loop();
   delay(1000);
 }
-<pre>
-**코드설명__**
+</pre>
+**코드설명**
+이 코드는 ESP32 기반의 장치가 AWS IoT와 통신하기 위한 Arduino 스케치입니다.
+
+1. WiFi 연결 설정: `WIFI_SSID` 및 `WIFI_PASSWORD`를 사용하여 Wi-Fi에 연결합니다.
+2. AWS IoT와 연결: `connectAWS()` 함수는 Wi-Fi에 연결한 후, AWS IoT에 연결합니다. `AWS_IOT_ENDPOINT`를 통해 AWS IoT 엔드포인트에 연결하며, `AWS_CERT_CA`, `AWS_CERT_CRT`, `AWS_CERT_PRIVATE`를 사용하여 보안 인증서를 설정합니다.
+3. 메시지 발행: `publishMessage()` 함수는 센서 데이터를 JSON 형식으로 구성하고, 해당 데이터를 AWS IoT에 발행합니다. 발행할 주제 및 데이터는 `AWS_IOT_PUBLISH_TOPIC`과 `jsonBuffer` 변수에 정의됩니다.
+4. 메시지 처리: `messageHandler()` 함수는 AWS IoT로부터 수신된 메시지를 처리합니다. 현재 주석 처리되어 있으며, 필요에 따라 메시지 처리 로직을 구현할 수 있습니다.
+5. Setup 및 Loop 함수: `setup()` 함수는 초기 설정을 수행하고, `loop()` 함수는 메시지 발행 및 AWS IoT와의 통신을 지속적으로 처리합니다.
+이 코드를 사용하면 ESP32 기반 장치가 AWS IoT와 통신하여 센서 데이터를 발행하고, AWS IoT로부터 메시지를 수신할 수 있습니다.
