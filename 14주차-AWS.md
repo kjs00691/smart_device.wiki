@@ -1,1 +1,1 @@
-Welcome to the smart_device wiki!
+https://aws.amazon.com
