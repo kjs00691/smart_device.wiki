@@ -106,7 +106,7 @@ void loop() {
   delay(1000);
 }
 </pre>
-**코드설명**
+**코드설명**<br>
 이 코드는 ESP32 기반의 장치가 AWS IoT와 통신하기 위한 Arduino 스케치입니다.
 
 1. WiFi 연결 설정: `WIFI_SSID` 및 `WIFI_PASSWORD`를 사용하여 Wi-Fi에 연결합니다.
