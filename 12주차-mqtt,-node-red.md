@@ -1,6 +1,6 @@
 # 코드
 ### 아래의 코드를 입력하고 실행
-<pre>
+```
 //#include <WiFi.h> //WIFI 라이브러리
 #include <EspMQTTClient.h> // PubSubclient 라이브러리를 포함한 ESP32 MQTT Client 라이브러리
 #include <DHT.h> //DHT11 라이브러리
@@ -41,7 +41,7 @@ client.publish("mytopic/temp", temp);
 client.publish("mytopic/humid", humid);
 delay(5000);
 }
-</pre>
+```
 <img width="299" alt="화면 캡처 2023-05-27 161507" src="https://github.com/kjs00691/smart_device/assets/63302658/0de0ea6f-a9b2-44c2-9875-f59af0620603">
 
 # mqtt노드 설정
