@@ -25,7 +25,7 @@ AWS의 주요 서비스로는 가상 서버를 제공하는 Amazon EC2, 안전�
 #include "secrets.h"
 #include &lt;WiFiClientSecure.h&gt;
 #include &lt;MQTTClient.h&gt;
-#include &ltArduinoJson.h&gt;
+#include &lt;ArduinoJson.h&gt;
 #include "WiFi.h"
 
 // The MQTT topics that this device should publish/subscribe
