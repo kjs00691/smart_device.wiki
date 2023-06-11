@@ -1,4 +1,6 @@
 # AWS
+<img width="500" alt="image" src="https://github.com/kjs00691/smart_device/assets/63302658/23193777-25e0-4dd2-81ad-ea8cefe356fb">
+
 AWS는 Amazon Web Services의 약자로, 아마존닷컴이 제공하는 클라우드 컴퓨팅 플랫폼입니다. <br>
 클라우드 컴퓨팅은 인터넷을 통해 IT 리소스를 제공하고 관리하는 방식을 말합니다. <br>
 AWS는 사용자에게 필요한 IT 인프라를 온디맨드로 제공하여 애플리케이션을 구축, 배포 및 관리할 수 있는 환경을 제공합니다.<br><br>
