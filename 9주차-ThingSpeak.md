@@ -42,3 +42,5 @@ https://thingspeak.com/
 ## 결과
 <img width="394" alt="image" src="https://user-images.githubusercontent.com/63302658/235447506-def7fd46-0bc0-4b51-84f3-3a6b3da3e646.png">
 
+## 실습후기
+ThingSpeak라는 온라인 IoT 데이터 저장 및 시각화 플랫폼을 처음 알게 된 수업이었고 실습을 통해 사용법을 알게 되었습니다.
