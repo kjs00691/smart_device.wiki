@@ -65,3 +65,6 @@ delay(5000);
 # 결과
 
 <img width="545" alt="화면 캡처 2023-05-27 161303" src="https://github.com/kjs00691/smart_device/assets/63302658/d0b37ae2-5074-4670-9b3d-86271ad039a7">
+
+## 실습 후기
+mqtt와 node-red를 같이 사용한 실습으로 연결이 제대로 되지 않는 문제들이 발생하였었습니다. 그래도 mqtt와 node-red를 연결하여 사용하는 방법을 경험하게 된 실습이었습니다. 
