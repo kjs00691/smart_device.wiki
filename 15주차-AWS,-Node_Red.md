@@ -1,4 +1,6 @@
 # AWS와 Node_Red
+![image](https://github.com/kjs00691/smart_device/assets/63302658/aa94285e-4560-45d8-82db-448eed3d62a1)
+
 ## AWS
 ## Node_Red
 Node-RED는 시각적 프로그래밍 도구로서, 인터넷으로 연결된 장치들 간의 데이터 흐름을 만들고 관리하기 위해 사용되는 오픈 소스 개발 도구입니다. 이를 통해 IoT (사물 인터넷) 애플리케이션과 워크플로우 자동화를 구축할 수 있습니다.<br><br>
